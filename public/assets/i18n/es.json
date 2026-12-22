@@ -1,0 +1,26 @@
+{
+    "app.name": "CIG-POS",
+    "app.tagline": "Sistema empresarial modular de punto de venta",
+
+    "nav.home": "Inicio",
+    "nav.changelog": "Registro de cambios",
+
+    "home.title": "Bienvenido a CIG-POS",
+    "home.subtitle": "Sistema empresarial modular en construcción.",
+    "home.version": "Versión del sistema",
+
+    "changelog.title": "Registro de cambios del sistema",
+    "changelog.subtitle": "Historial inmutable de todas las versiones publicadas.",
+    "changelog.version": "Versión",
+    "changelog.date": "Fecha",
+    "changelog.category": "Categoría",
+    "changelog.description": "Descripción",
+    "changelog.loading": "Cargando…",
+    "changelog.empty": "No hay entradas registradas.",
+
+    "theme.toggle": "Cambiar tema",
+    "language.switch": "Cambiar idioma",
+
+    "error.notFound": "Página no encontrada.",
+    "error.generic": "Ha ocurrido un error inesperado."
+}

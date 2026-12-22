@@ -1,0 +1,22 @@
+/**
+ * CIG-POS - Tema oscuro
+ *
+ * @version 0.1.0-dev.1
+ * @since 0.1.0-dev.1
+ */
+
+[data-theme="dark"] {
+    --color-bg-primary: #0f172a;
+    --color-bg-secondary: #1e293b;
+    --color-text-primary: #f1f5f9;
+    --color-text-secondary: #94a3b8;
+    --color-border: #334155;
+    --color-primary: #3b82f6;
+    --color-primary-hover: #60a5fa;
+    --color-primary-contrast: #ffffff;
+    --color-success: #10b981;
+    --color-warning: #f59e0b;
+    --color-danger: #ef4444;
+    --color-info: #3b82f6;
+    color-scheme: dark;
+}

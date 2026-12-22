@@ -1,0 +1,23 @@
+/**
+ * CIG-POS - Tema claro
+ *
+ * @version 0.1.0-dev.1
+ * @since 0.1.0-dev.1
+ */
+
+:root,
+[data-theme="light"] {
+    --color-bg-primary: #ffffff;
+    --color-bg-secondary: #f9fafb;
+    --color-text-primary: #111827;
+    --color-text-secondary: #6b7280;
+    --color-border: #e5e7eb;
+    --color-primary: #2563eb;
+    --color-primary-hover: #1d4ed8;
+    --color-primary-contrast: #ffffff;
+    --color-success: #10b981;
+    --color-warning: #f59e0b;
+    --color-danger: #ef4444;
+    --color-info: #3b82f6;
+    color-scheme: light;
+}

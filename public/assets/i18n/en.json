@@ -1,0 +1,26 @@
+{
+    "app.name": "CIG-POS",
+    "app.tagline": "Modular enterprise point of sale system",
+
+    "nav.home": "Home",
+    "nav.changelog": "Changelog",
+
+    "home.title": "Welcome to CIG-POS",
+    "home.subtitle": "Modular enterprise system under construction.",
+    "home.version": "System version",
+
+    "changelog.title": "System changelog",
+    "changelog.subtitle": "Immutable history of all published versions.",
+    "changelog.version": "Version",
+    "changelog.date": "Date",
+    "changelog.category": "Category",
+    "changelog.description": "Description",
+    "changelog.loading": "Loading…",
+    "changelog.empty": "No entries recorded.",
+
+    "theme.toggle": "Toggle theme",
+    "language.switch": "Switch language",
+
+    "error.notFound": "Page not found.",
+    "error.generic": "An unexpected error occurred."
+}

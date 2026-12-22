@@ -1,0 +1,41 @@
+# Dependencies
+/vendor/
+/node_modules/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+/.idea/
+/.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+/logs/
+*.log
+
+# Cache
+/cache/
+/tmp/
+
+# Build artifacts
+/build/
+/dist/
+/.build/
+
+# PHPUnit
+.phpunit.result.cache
+.phpunit.cache/
+
+# Database
+*.sqlite
+*.sqlite3
